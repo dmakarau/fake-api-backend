@@ -1,0 +1,17 @@
+# Render blueprint for a private, self-hosted copy of the Platzi Fake Store API.
+services:
+  - type: web
+    name: fs-api-0ef866cb
+    runtime: node
+    plan: free # keep explicit: without it Render picks a paid plan
+    region: frankfurt
+    buildCommand: npm ci --include=dev && npm run build
+    startCommand: npm run start:prod
+    healthCheckPath: /api/v1/categories
+    envVars:
+      - key: ACCESS_SECRET_KEY
+        generateValue: true
+      - key: REFRESH_SECRET_KEY
+        generateValue: true
+      - key: RECOVERY_SECRET_KEY
+        generateValue: true

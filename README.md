@@ -1,3 +1,6 @@
+> **Note:** this is a personal copy of the Platzi Fake Store API, used only for study purposes.
+> It is not the official service and comes with no guarantees: data is reset regularly.
+
 <p align="center">
   <a href="http://nestjs.com/" target="blank"><img src="https://nestjs.com/img/logo_text.svg" width="320" alt="Nest Logo" /></a>
 </p>
